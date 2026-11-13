@@ -36,6 +36,10 @@ AI assistants were used in preparing the original Spanish material. The original
 
 The text, original figures, and exercises are distributed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, adapt, and redistribute them, including commercially, provided you credit the authors. This translation uses the same license. Repository code, including figure scripts and filters, is licensed under MIT. Third-party images, KaTeX, the citation style, and linked tools retain their own licenses; see [LICENSE-CONTENT.md](https://github.com/josemagalan/genetic-algorithms-lab-book/blob/main/LICENSE-CONTENT.md).
 
+## Usage Statistics {#estadisticas}
+
+To find out whether this material is useful, the book counts page views with [GoatCounter](https://www.goatcounter.com/){target="_blank"}, an open-source service. It sets no cookies and does not identify visitors: it records which pages are viewed and how often, along with general data such as the browser, the approximate country, and the referring page. The total appears in the footer of each page, and the [statistics panel](https://josemagalan.goatcounter.com/){target="_blank"} is public.
+
 ## Comments and Contact {#contacto}
 
 Use **Send a comment about this page** to report a typo, an unexpected result, or a broken link. It opens a GitHub form with the page and version filled in. Without a GitHub account, contact an author through their personal or academic page:

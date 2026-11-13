@@ -21,6 +21,11 @@ import zipfile
 BOOK = Path(__file__).resolve().parents[1]
 
 
+SCRIPT_COMENTARIOS = '<script src="comentarios.js"></script>'
+SCRIPT_CONTADOR = ('<script data-goatcounter="https://josemagalan.goatcounter.com/count" async '
+                   'src="https://gc.zgo.at/count.js"></script><script src="contador.js"></script>')
+
+
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -237,6 +242,17 @@ def preparar_ingles(destino, meta):
         p.write_text(texto, encoding='utf-8')
     config = destino / '_quarto.yml'
     config.write_text(sin_hooks(config.read_text(encoding='utf-8')), encoding='utf-8')
+    # Contador de visitas (GoatCounter): la edición inglesa sale de la etiqueta fuente, que puede no
+    # llevarlo. Se añade con el mismo script que _quarto.yml del libro actual y se omite si ya está.
+    shutil.copyfile(BOOK / 'contador.js', destino / 'contador.js')
+    texto = config.read_text(encoding='utf-8')
+    if 'contador.js' not in texto:
+        for antes, despues in (('    - comentarios.js\n', '    - comentarios.js\n    - contador.js\n'),
+                               (SCRIPT_COMENTARIOS + "'", SCRIPT_COMENTARIOS + SCRIPT_CONTADOR + "'")):
+            if antes not in texto:
+                raise ValueError(f'El _quarto.yml fuente ha cambiado: {antes}')
+            texto = texto.replace(antes, despues)
+        config.write_text(texto, encoding='utf-8')
     shutil.copyfile(BOOK / 'en/_quarto-en.yml', destino / '_quarto-en.yml')
     # El resto de la copia sale de la etiqueta fuente (v1.0). La bibliografía y el
     # estilo de citas se toman de la copia de trabajo para que sus correcciones

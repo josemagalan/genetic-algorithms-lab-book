@@ -8,6 +8,7 @@ project:
   resources:
     - vendor/
     - comentarios.js
+    - contador.js
 
 book:
   title: "Evolución a la vista"
@@ -125,7 +126,7 @@ format:
     template-partials:
       - plantillas/title-metadata.html # autores agrupados; filiaciones numeradas debajo
     include-after-body:
-      text: '<script src="comentarios.js"></script>'
+      text: '<script src="comentarios.js"></script><script data-goatcounter="https://josemagalan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script src="contador.js"></script>'
     html-math-method:
       method: katex
       url: "vendor/katex/"   # KaTeX 0.19.0 (MIT) copiado en local
