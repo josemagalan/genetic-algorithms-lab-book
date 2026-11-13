@@ -245,9 +245,10 @@ def preparar_ingles(destino, meta):
     # Contador de visitas (GoatCounter): la edición inglesa sale de la etiqueta fuente, que puede no
     # llevarlo. Se añade con el mismo script que _quarto.yml del libro actual y se omite si ya está.
     shutil.copyfile(BOOK / 'contador.js', destino / 'contador.js')
+    shutil.copyfile(BOOK / 'favicon.svg', destino / 'favicon.svg')
     texto = config.read_text(encoding='utf-8')
     if 'contador.js' not in texto:
-        for antes, despues in (('    - comentarios.js\n', '    - comentarios.js\n    - contador.js\n'),
+        for antes, despues in (('    - comentarios.js\n', '    - comentarios.js\n    - contador.js\n    - favicon.svg\n'),
                                (SCRIPT_COMENTARIOS + "'", SCRIPT_COMENTARIOS + SCRIPT_CONTADOR + "'")):
             if antes not in texto:
                 raise ValueError(f'El _quarto.yml fuente ha cambiado: {antes}')

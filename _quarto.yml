@@ -9,11 +9,13 @@ project:
     - vendor/
     - comentarios.js
     - contador.js
+    - favicon.svg
 
 book:
   title: "Evolución a la vista"
   subtitle: "Algoritmos genéticos en un laboratorio interactivo"
   cover-image: figuras/portada.svg
+  favicon: favicon.svg
   cover-image-alt: "Portada de Evolución a la vista. Algoritmos genéticos en un laboratorio interactivo: un panel digital con controles, cadenas binarias y gráficas."
   site-url: https://josemagalan.github.io/genetic-algorithms-lab-book/
   repo-url: https://github.com/josemagalan/genetic-algorithms-lab-book

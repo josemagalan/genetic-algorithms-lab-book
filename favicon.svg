@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Evolución a la vista">
+  <title>Evolución a la vista</title>
+  <rect width="64" height="64" rx="14" fill="#19362f"/>
+  <g stroke="#88c2ac" stroke-width="3" fill="none">
+    <circle cx="16" cy="22" r="5.5" fill="#88c2ac"/>
+    <circle cx="32" cy="22" r="5.5"/>
+    <circle cx="48" cy="22" r="5.5" fill="#88c2ac"/>
+    <circle cx="16" cy="42" r="5.5"/>
+    <circle cx="32" cy="42" r="5.5" fill="#88c2ac"/>
+    <circle cx="48" cy="42" r="5.5" stroke="#c9c2f7" fill="#c9c2f7"/>
+  </g>
+</svg>
