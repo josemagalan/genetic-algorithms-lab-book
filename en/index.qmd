@@ -68,7 +68,7 @@ The [contents](indice.qmd) list every section with its level, and the [activity 
 
 If you use the book as a textbook, the lab offers resources for class and for assessment, in addition to the activities in the text:
 
-- **In class**, the modules' step-by-step animations can be projected to explain each operator, and the simulators to discuss their effects on the population.
+- **In class**, the modules' step-by-step animations can be projected to explain each operator: the **Present** button shows them full screen, with the pseudocode alongside and each step's explanation in large type. The simulators can be used to discuss their effects on the population.
 - **For independent study**, the **Practice** mode of the five modules works as self-assessment: students solve an exercise, the tool checks it and shows them the step-by-step solution.
 - **For assessment**, each module generates question banks for Moodle (Moodle XML format) at three levels of difficulty. Depending on the module, students calculate a result, identify the operator, or find the error. The questions are organized into categories, so a quiz can draw random questions from them. The feedback for each question gives the solution and links to the step-by-step solution of that same exercise in the tool, so students can see, visually and interactively, why the answer is correct.
 

@@ -66,7 +66,7 @@ El [índice general](indice.qmd) muestra todas las secciones con su nivel, y el 
 
 Si vas a usar el libro como manual, el laboratorio ofrece, además de las actividades del texto, recursos para la clase y para la evaluación:
 
-- **En el aula**, las animaciones paso a paso de los módulos pueden proyectarse para explicar cada operador, y los simuladores, para discutir sus efectos sobre la población.
+- **En el aula**, las animaciones paso a paso de los módulos pueden proyectarse para explicar cada operador: el botón **Proyectar** las pone a pantalla completa, con el pseudocódigo al lado y la explicación de cada paso en letra grande. Los simuladores sirven para discutir sus efectos sobre la población.
 - **Para el trabajo autónomo**, el modo práctica de los cinco módulos sirve de autoevaluación: el estudiante resuelve un ejercicio, la herramienta lo corrige y le muestra la resolución paso a paso.
 - **Para la evaluación**, cada módulo genera bancos de preguntas para Moodle (formato Moodle XML), en tres niveles de dificultad: calcular un resultado, identificar el operador o encontrar el error, según el módulo. Están organizados en categorías para usar preguntas aleatorias en un cuestionario. La retroalimentación de cada pregunta da la solución y enlaza con la resolución paso a paso de ese mismo ejercicio en la herramienta, de modo que el estudiante ve, de forma visual e interactiva, por qué la respuesta es la correcta.
 
